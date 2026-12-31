@@ -49,7 +49,7 @@ Each device keeps its own allow-list; copy it between devices with Backup.
 - Only the "All" tab on Home gets videos added; it shows up to 60 of them.
 - A newly allowed channel shows up on Home the next time Home reloads.
 - Playlists are hidden, even from allowed channels, because they carry no channel ID.
-- The patches target one specific YouTube Kids version, listed below.
+- The patches target specific YouTube Kids versions, listed below.
 
 ## 🩹 Patches list
 
