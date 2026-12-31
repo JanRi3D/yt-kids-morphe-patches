@@ -1,6 +1,7 @@
 package app.kidsfilter.patches.allowlist
 
 import app.kidsfilter.patches.shared.Constants.COMPATIBILITY_YOUTUBE_KIDS
+import app.kidsfilter.patches.shared.extensionPatch
 import app.morphe.patcher.extensions.InstructionExtensions.addInstruction
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructionsWithLabels
@@ -101,9 +102,7 @@ val channelAllowListPatch = patch(
 ) {
     compatibleWith(COMPATIBILITY_YOUTUBE_KIDS)
 
-    dependsOn(gateActivityManifestPatch)
-
-    extendWith("extensions/extension.mpe")
+    dependsOn(gateActivityManifestPatch, extensionPatch)
 
     execute {
         // region Extension init.
